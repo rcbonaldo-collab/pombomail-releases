@@ -3,11 +3,11 @@
 Este repositório guarda só os instaladores (APK) do PomboMail para Android. O próprio app verifica
 o arquivo `latest.json` daqui e oferece a atualização (Configurações › Sobre e atualizações).
 
-**Versão atual:** 0.6.2 — [baixar o APK](https://raw.githubusercontent.com/rcbonaldo-collab/pombomail-releases/main/apk/PomboMail-0.6.2.apk)
+**Versão atual:** 0.6.3 — [baixar o APK](https://raw.githubusercontent.com/rcbonaldo-collab/pombomail-releases/main/apk/PomboMail-0.6.3.apk)
 
-Imagens na assinatura: fotos do celular (inclusive HEIC) e assinaturas .html com as imagens junto. Aviso quando uma imagem não puder ser lida.
+Imagens da assinatura no tamanho e na qualidade originais (sem recompressão). Importante: insira de novo as imagens da assinatura para que elas fiquem com o arquivo original.
 
-- SHA-256 do APK: `66c97cca4f3541eaac36e54ae474a1db1cedb72a1d1bdf9c377bfe370f57c372`
+- SHA-256 do APK: `7402deadee15d06b505bd496d20d30d4959aca5bc82476ef75423bd9ae434490`
 - Certificado de assinatura (SHA-256): `77a0146cd47f63c2c8287d85322298c30234a41f601a9c69d249d502df69dd6f`
 
 O Android só instala uma versão nova por cima se a assinatura for a mesma do app já instalado.
