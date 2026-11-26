@@ -1,10 +1,10 @@
 {
-  "versionCode": 8,
-  "versionName": "0.6.1",
-  "apkUrl": "https://raw.githubusercontent.com/rcbonaldo-collab/pombomail-releases/main/apk/PomboMail-0.6.1.apk",
-  "sha256": "e068deba467977f15a01d1b07abe8a14c622491517623bc78aaf2c70c7aa6522",
-  "size": 17890041,
-  "notes": "Primeira versão publicada aqui. Corrige o app fechando ao abrir (0.6.0) e traz a atualização pelo próprio app.",
+  "versionCode": 9,
+  "versionName": "0.6.2",
+  "apkUrl": "https://raw.githubusercontent.com/rcbonaldo-collab/pombomail-releases/main/apk/PomboMail-0.6.2.apk",
+  "sha256": "66c97cca4f3541eaac36e54ae474a1db1cedb72a1d1bdf9c377bfe370f57c372",
+  "size": 17906429,
+  "notes": "Imagens na assinatura: fotos do celular (inclusive HEIC) e assinaturas .html com as imagens junto. Aviso quando uma imagem não puder ser lida.",
   "published": "2026-11-26",
   "signatureSha256": "77a0146cd47f63c2c8287d85322298c30234a41f601a9c69d249d502df69dd6f"
 }
