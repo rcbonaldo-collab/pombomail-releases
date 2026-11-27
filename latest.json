@@ -1,10 +1,10 @@
 {
-  "versionCode": 12,
-  "versionName": "0.7.1",
-  "apkUrl": "https://raw.githubusercontent.com/rcbonaldo-collab/pombomail-releases/main/apk/PomboMail-0.7.1.apk",
-  "sha256": "e610644e0910036847e121a7f3c941c15487f34d5a9068090a01ba871c7d4d9a",
-  "size": 18336209,
-  "notes": "Tablet: lista de e-mails ao lado da mensagem (divisão vertical), com a divisória ajustável arrastando.",
+  "versionCode": 13,
+  "versionName": "0.7.2",
+  "apkUrl": "https://raw.githubusercontent.com/rcbonaldo-collab/pombomail-releases/main/apk/PomboMail-0.7.2.apk",
+  "sha256": "39e6e154a6d69703219d03321546f1d1ed25883161ec3a360d75901abc19f6a1",
+  "size": 18345611,
+  "notes": "Novo logo do PomboMail (pombo azul com envelope) no ícone do app e nas notificações.",
   "published": "2026-11-27",
   "signatureSha256": "77a0146cd47f63c2c8287d85322298c30234a41f601a9c69d249d502df69dd6f"
 }
