@@ -1,0 +1,9 @@
+{
+  "versionCode": 2,
+  "versionName": "0.2.0",
+  "url": "https://github.com/rcbonaldo-collab/pombomail-releases/releases/download/windows-v0.2.0/PomboMail-Windows.msi",
+  "sha256": "55caf43ef86970205ac0fe82f471fe1b3ca129f6ab819eebe8e64358a566d321",
+  "size": 162618262,
+  "notes": "Windows: mensagens claras quando o token de publicação não tem acesso",
+  "published": "2026-11-27"
+}
