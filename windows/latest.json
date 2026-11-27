@@ -4,6 +4,6 @@
   "url": "https://github.com/rcbonaldo-collab/pombomail-releases/releases/download/windows-v0.2.0/PomboMail-Windows.msi",
   "sha256": "55caf43ef86970205ac0fe82f471fe1b3ca129f6ab819eebe8e64358a566d321",
   "size": 162618262,
-  "notes": "Windows: mensagens claras quando o token de publicação não tem acesso",
+  "notes": "PomboMail para Windows: e-mail, agenda por link, contatos, escrever com formatação e corretor ortográfico, aviso de e-mail novo perto do relógio e atualização pelo próprio app.",
   "published": "2026-11-27"
 }
