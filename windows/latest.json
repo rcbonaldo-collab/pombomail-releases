@@ -1,9 +1,9 @@
 {
-  "versionCode": 6,
-  "versionName": "0.4.2",
-  "url": "https://github.com/rcbonaldo-collab/pombomail-releases/releases/download/windows-v0.4.2/PomboMail-Windows.msi",
-  "sha256": "85a4790ab86bf1688c4ba200dfebfbebb5023bc4039193853e8da7656931ce2d",
-  "size": 171884170,
-  "notes": "Correção: a atualização pelo próprio app não faz mais o PomboMail sumir, e os seus dados ficam numa pasta separada do programa (%APPDATA%\\PomboMail). Novidade: Agenda no estilo do Google Agenda, com as visões Dia, Semana, Mês e Agenda.",
+  "versionCode": 7,
+  "versionName": "0.4.3",
+  "url": "https://github.com/rcbonaldo-collab/pombomail-releases/releases/download/windows-v0.4.3/PomboMail-Windows.msi",
+  "sha256": "b217eac71c91decb94cfe81baf8c1c56762d6cdfcf3f7e769f26e5d1ba51cd3e",
+  "size": 171900551,
+  "notes": "Novidades: avisos de e-mail na hora (o PomboMail fica conectado à Entrada e avisa assim que chega); paleta de 24 cores nas agendas por link, com a opção de trocar a cor depois; Agenda no estilo do Google Agenda. Correção: a atualização pelo app não faz mais o PomboMail sumir.",
   "published": "2026-11-28"
 }
