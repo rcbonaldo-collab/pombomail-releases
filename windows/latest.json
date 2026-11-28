@@ -1,9 +1,9 @@
 {
-  "versionCode": 4,
-  "versionName": "0.4.0",
-  "url": "https://github.com/rcbonaldo-collab/pombomail-releases/releases/download/windows-v0.4.0/PomboMail-Windows.msi",
-  "sha256": "55891c8d21310cf560ddaa40bab9f764f0f74fa66b64dd1220378fb80cbb2e69",
-  "size": 171802248,
-  "notes": "Novidades: visual novo em cartões, com fonte Nunito e paleta de 8 cores (Configurações › Geral › Aparência); Configurações reorganizadas, com busca; menu das pastas no botão direito (criar subpasta, renomear, cor, mover, excluir, esvaziar, favoritos); botão \"Novo\" com e-mail, evento, contato e pasta; ocultar o painel de pastas.",
+  "versionCode": 5,
+  "versionName": "0.4.1",
+  "url": "https://github.com/rcbonaldo-collab/pombomail-releases/releases/download/windows-v0.4.1/PomboMail-Windows.msi",
+  "sha256": "10b20f43381cf3d9ed88c5eb84b8ad8dff386726893748179f1bdcd856e0c53c",
+  "size": 171806343,
+  "notes": "Correção: a atualização pelo próprio app não faz mais o PomboMail sumir. O instalador agora espera o app fechar antes de trocar os arquivos, e os seus dados ficam numa pasta separada do programa (%APPDATA%\\PomboMail), movidos automaticamente.",
   "published": "2026-11-28"
 }
