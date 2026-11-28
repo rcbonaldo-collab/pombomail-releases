@@ -1,10 +1,10 @@
 {
-  "versionCode": 14,
-  "versionName": "0.7.3",
-  "apkUrl": "https://raw.githubusercontent.com/rcbonaldo-collab/pombomail-releases/main/apk/PomboMail-0.7.3.apk",
-  "sha256": "78fa14d3aca5851cd73547d538fafd414670afe98cb05f489d749453dad85b39",
-  "size": 18361995,
-  "notes": "Correção na lista de conversas e preparação para a versão de Windows (mesmo código nos dois).",
-  "published": "2026-11-27",
+  "versionCode": 15,
+  "versionName": "0.8.0",
+  "apkUrl": "https://raw.githubusercontent.com/rcbonaldo-collab/pombomail-releases/main/apk/PomboMail-0.8.0.apk",
+  "sha256": "bb7afe04f9d38115b71d92fde9d8bd94f6d7b843b386dab4aa08c6226914cd26",
+  "size": 22099049,
+  "notes": "Novidades: rascunhos salvos sozinhos e \"Desfazer envio\"; aviso de anexo esquecido; imprimir/PDF; Entrada unificada, etiquetas e filtros; responder convites de reunião e criar eventos na agenda; criptografia e assinatura OpenPGP (compatível com GnuPG).",
+  "published": "2026-11-28",
   "signatureSha256": "77a0146cd47f63c2c8287d85322298c30234a41f601a9c69d249d502df69dd6f"
 }
