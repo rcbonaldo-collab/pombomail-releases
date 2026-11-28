@@ -1,10 +1,10 @@
 {
-  "versionCode": 18,
-  "versionName": "0.9.2",
-  "apkUrl": "https://raw.githubusercontent.com/rcbonaldo-collab/pombomail-releases/main/apk/PomboMail-0.9.2.apk",
-  "sha256": "b569e927ca1e9cf644a97f264ef2cf12ddbee4f7486e7e854fcbf96bafd2ff7e",
+  "versionCode": 19,
+  "versionName": "0.9.3",
+  "apkUrl": "https://raw.githubusercontent.com/rcbonaldo-collab/pombomail-releases/main/apk/PomboMail-0.9.3.apk",
+  "sha256": "8ab291f90ffe34383d0a49e0f2e0052f5ab00622ba38f2d53503d0ed5fa2b0d1",
   "size": 22493848,
-  "notes": "Novidades: avisos de e-mail na hora (o app fica conectado à Entrada e avisa assim que chega; o Android mostra uma notificação fixa discreta); 24 cores nas agendas por link, com a opção de trocar depois.",
+  "notes": "Correção: na Agenda, a barra de cima não fica mais por baixo da barra de notificações; se faltar a permissão das agendas, o aviso aparece direto na tela.",
   "published": "2026-11-28",
   "signatureSha256": "77a0146cd47f63c2c8287d85322298c30234a41f601a9c69d249d502df69dd6f"
 }
