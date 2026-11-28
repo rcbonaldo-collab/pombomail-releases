@@ -1,10 +1,10 @@
 {
-  "versionCode": 15,
-  "versionName": "0.8.0",
-  "apkUrl": "https://raw.githubusercontent.com/rcbonaldo-collab/pombomail-releases/main/apk/PomboMail-0.8.0.apk",
-  "sha256": "bb7afe04f9d38115b71d92fde9d8bd94f6d7b843b386dab4aa08c6226914cd26",
-  "size": 22099049,
-  "notes": "Novidades: rascunhos salvos sozinhos e \"Desfazer envio\"; aviso de anexo esquecido; imprimir/PDF; Entrada unificada, etiquetas e filtros; responder convites de reunião e criar eventos na agenda; criptografia e assinatura OpenPGP (compatível com GnuPG).",
+  "versionCode": 16,
+  "versionName": "0.9.0",
+  "apkUrl": "https://raw.githubusercontent.com/rcbonaldo-collab/pombomail-releases/main/apk/PomboMail-0.9.0.apk",
+  "sha256": "997b8341274a13dd780223dec3629d51ca4107bce58b1ca6b1dd824f3d0f980e",
+  "size": 22427964,
+  "notes": "Novidades: visual novo em cartões, com paleta de 8 cores (Configurações › Geral › Aparência); Configurações reorganizadas, com busca; toque longo numa pasta abre o menu (criar subpasta, renomear, cor, mover, excluir, esvaziar, favoritos); botão Novo com e-mail, evento, contato e pasta.",
   "published": "2026-11-28",
   "signatureSha256": "77a0146cd47f63c2c8287d85322298c30234a41f601a9c69d249d502df69dd6f"
 }
