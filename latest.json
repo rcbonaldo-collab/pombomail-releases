@@ -1,10 +1,10 @@
 {
-  "versionCode": 23,
-  "versionName": "0.9.7",
-  "apkUrl": "https://raw.githubusercontent.com/rcbonaldo-collab/pombomail-releases/main/apk/PomboMail-0.9.7.apk",
-  "sha256": "dd031b0acb92ba3d564a7c9541ed1fb39959707e5e0d0500a2a01e1a56014734",
-  "size": 22854296,
-  "notes": "Tarefas (listas, filtros, minicalendário, .ics) e configurações por conta: identidade, servidor, cópias e pastas, redação, spam, sincronização e confirmação de leitura.",
+  "versionCode": 24,
+  "versionName": "0.9.8",
+  "apkUrl": "https://raw.githubusercontent.com/rcbonaldo-collab/pombomail-releases/main/apk/PomboMail-0.9.8.apk",
+  "sha256": "be06b2547d4dc370970b97f8e1bda310beb52486be99895ee49acb9bfa09da60",
+  "size": 22887123,
+  "notes": "Sincronização entre aparelhos: contas, configurações, assinaturas, filtros, contatos, tarefas e preferências iguais no celular e no computador, criptografados com uma frase sua, na sua própria caixa de e-mail.",
   "published": "2026-11-30",
   "signatureSha256": "77a0146cd47f63c2c8287d85322298c30234a41f601a9c69d249d502df69dd6f"
 }
