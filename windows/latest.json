@@ -1,9 +1,9 @@
 {
-  "versionCode": 9,
-  "versionName": "0.4.5",
-  "url": "https://github.com/rcbonaldo-collab/pombomail-releases/releases/download/windows-v0.4.5/PomboMail-Windows.msi",
-  "sha256": "a50352fb4cdbad2c37e7ae360dfa8bad8e940bc8d43fe0cc6d9abada8786c572",
-  "size": 172146313,
-  "notes": "A assinatura agora vai no corpo do e-mail (em e-mail novo, resposta e encaminhamento, acima do texto citado) e pode ser editada ali mesmo. Contatos novos: catálogo com listas, detalhes com Escrever, Evento e Pesquisar, e ficha completa (vários e-mails e telefones, endereços, aniversário, empresa, cargo e notas). Correção: a atualização pelo próprio app instala a versão nova e abre o PomboMail de novo sozinha.",
+  "versionCode": 10,
+  "versionName": "0.4.6",
+  "url": "https://github.com/rcbonaldo-collab/pombomail-releases/releases/download/windows-v0.4.6/PomboMail-Windows.msi",
+  "sha256": "3ca31a752e5a771e8bb5920f3f6f8fb60757874d9604266e81659445ba422dfa",
+  "size": 172166792,
+  "notes": "Janela de escrever maior, com botão de maximizar e redimensionável arrastando as bordas ou o canto (o tamanho fica guardado). O aviso \"Enviando… Desfazer\" e as mensagens rápidas agora aparecem por cima do painel de leitura. Assinaturas do Outlook sem os \"□\" no texto.",
   "published": "2026-11-30"
 }
