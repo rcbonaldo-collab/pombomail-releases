@@ -1,10 +1,10 @@
 {
-  "versionCode": 20,
-  "versionName": "0.9.4",
-  "apkUrl": "https://raw.githubusercontent.com/rcbonaldo-collab/pombomail-releases/main/apk/PomboMail-0.9.4.apk",
-  "sha256": "14021f5e686d050fd595f9eda1287ea46c39818f3cc52adac9c8266b78cbe712",
-  "size": 22641304,
-  "notes": "Contatos novos: catálogo com listas (ex.: Diretoria, Equipe), detalhes com Escrever, Evento e Pesquisar, e ficha completa (vários e-mails e telefones, endereços, sites, aniversário, empresa, cargo e notas). Importa e exporta .vcf/.csv com as listas.",
+  "versionCode": 21,
+  "versionName": "0.9.5",
+  "apkUrl": "https://raw.githubusercontent.com/rcbonaldo-collab/pombomail-releases/main/apk/PomboMail-0.9.5.apk",
+  "sha256": "42e17d65c959e42968e667b81d2383efdaa865a37e1a134f54a006e5abbcea51",
+  "size": 22641300,
+  "notes": "A assinatura agora vai no corpo do e-mail (novo, resposta e encaminhamento, acima do texto citado). Contatos novos: catálogo com listas, detalhes com Escrever, Evento e Pesquisar, e ficha completa.",
   "published": "2026-11-30",
   "signatureSha256": "77a0146cd47f63c2c8287d85322298c30234a41f601a9c69d249d502df69dd6f"
 }
