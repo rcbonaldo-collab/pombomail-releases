@@ -1,9 +1,9 @@
 {
-  "versionCode": 14,
-  "versionName": "0.4.10",
-  "url": "https://github.com/rcbonaldo-collab/pombomail-releases/releases/download/windows-v0.4.10/PomboMail-Windows.msi",
-  "sha256": "b3c1d9aa9ab3bb2954a9faaf4c06d36b6b79334246f088463ae885047ddf820a",
-  "size": 172650124,
-  "notes": "Endereços clicáveis na mensagem (De, Para, Cc): escrever, adicionar aos contatos, adicionar e editar, pôr numa lista, ver o contato, copiar o endereço, pesquisar mensagens, criar filtro e novo evento. Listas longas de destinatários mostram \"e mais N\". Nomes com acento que chegavam quebrados (\"AdÃ£o\") agora aparecem certos.",
-  "published": "2026-11-30"
+  "versionCode": 15,
+  "versionName": "0.4.11",
+  "url": "https://github.com/rcbonaldo-collab/pombomail-releases/releases/download/windows-v0.4.11/PomboMail-Windows.msi",
+  "sha256": "84ce26e713fa77f228d656eb8c3335303d832159636a306381190fdbec93a0f2",
+  "size": 172699275,
+  "notes": "Nova barra de formatação na janela de escrever, no visual do app: desfazer/refazer, fonte, tamanho, negrito, itálico, sublinhado, tachado, cor do texto, marca-texto, alinhamento, listas, recuo, citação, link, imagem e limpar formatação. Aviso de anexo esquecido enquanto você escreve: se o texto fala de anexo e não há nada anexado, aparece uma faixa no rodapé com \"Adicionar anexo…\" (a assinatura e o texto citado não contam).",
+  "published": "2026-12-01"
 }
