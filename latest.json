@@ -1,10 +1,10 @@
 {
-  "versionCode": 27,
-  "versionName": "0.9.11",
-  "apkUrl": "https://raw.githubusercontent.com/rcbonaldo-collab/pombomail-releases/main/apk/PomboMail-0.9.11.apk",
-  "sha256": "aaeb82b2952d6e5b1d58967a12627a990bce73500c64916ab8ec6dee41ff6585",
-  "size": 22919891,
-  "notes": "Aviso de anexo esquecido enquanto você escreve: se o texto fala de anexo e não há nada anexado, aparece uma faixa com Adicionar anexo.",
+  "versionCode": 28,
+  "versionName": "0.9.12",
+  "apkUrl": "https://raw.githubusercontent.com/rcbonaldo-collab/pombomail-releases/main/apk/PomboMail-0.9.12.apk",
+  "sha256": "6cb79c09ab18cb00e5f307b20055aaf3cb34d38b455c112228a60b7c7b18a58d",
+  "size": 16098257,
+  "notes": "Preparação para a Google Play: Android 16, versão de produção e tela de licenças. Avisa quando a próxima versão precisar ser reinstalada (assinatura definitiva).",
   "published": "2026-12-01",
   "signatureSha256": "77a0146cd47f63c2c8287d85322298c30234a41f601a9c69d249d502df69dd6f"
 }
