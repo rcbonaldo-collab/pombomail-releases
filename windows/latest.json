@@ -1,9 +1,9 @@
 {
-  "versionCode": 16,
-  "versionName": "0.4.12",
-  "url": "https://github.com/rcbonaldo-collab/pombomail-releases/releases/download/windows-v0.4.12/PomboMail-Windows.msi",
-  "sha256": "682fd04c732b3188bf41d070a3d2f7c7717a553c0ae57e724e4ae087ffdfc273",
-  "size": 172699273,
-  "notes": "Correções: a atualização não mostra mais a janela preta do Prompt de Comando (só a barra de progresso do instalador); o menu \"Fonte\" da barra de formatação não dá mais erro ao abrir.",
+  "versionCode": 17,
+  "versionName": "0.4.13",
+  "url": "https://github.com/rcbonaldo-collab/pombomail-releases/releases/download/windows-v0.4.13/PomboMail-Windows.msi",
+  "sha256": "78519f4475b3969549a8a354041c23fa6d7b24d05432f574798ca4c571794f7b",
+  "size": 172703373,
+  "notes": "Barra de formatação com todas as funções da barra antiga, no visual novo: recortar, copiar e colar, Parágrafo/Título 1–6, todas as fontes instaladas, tamanho em pt (8 a 36), negrito, itálico, sublinhado, tachado, cores, alinhamento, listas, recuo e linha horizontal — além de desfazer/refazer, citação, link, imagem e limpar formatação. Os menus mostram a fonte, o tamanho e o formato de onde está o cursor.",
   "published": "2026-12-01"
 }
