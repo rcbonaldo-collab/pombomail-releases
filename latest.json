@@ -1,10 +1,10 @@
 {
-  "versionCode": 28,
-  "versionName": "0.9.12",
-  "apkUrl": "https://raw.githubusercontent.com/rcbonaldo-collab/pombomail-releases/main/apk/PomboMail-0.9.12.apk",
-  "sha256": "6cb79c09ab18cb00e5f307b20055aaf3cb34d38b455c112228a60b7c7b18a58d",
+  "versionCode": 29,
+  "versionName": "0.10.0",
+  "apkUrl": "https://raw.githubusercontent.com/rcbonaldo-collab/pombomail-releases/main/apk/PomboMail-0.10.0.apk",
+  "sha256": "f0c501875394c111d3bd4f8dbb6c51db2a592aa8142b495a40ac42741bab5ce9",
   "size": 16098257,
-  "notes": "Preparação para a Google Play: Android 16, versão de produção e tela de licenças. Avisa quando a próxima versão precisar ser reinstalada (assinatura definitiva).",
+  "notes": "Versão com a assinatura definitiva do PomboMail (a mesma da Google Play). Quem tem uma versão anterior precisa desinstalar e instalar de novo uma vez — ligue a sincronização antes para trazer contas, contatos e tarefas de volta.",
   "published": "2026-12-01",
-  "signatureSha256": "77a0146cd47f63c2c8287d85322298c30234a41f601a9c69d249d502df69dd6f"
+  "signatureSha256": "5ca0a3491be183be779b949d0262e82a37f5d851cb643909a4f6bffed7cb0fe4"
 }
