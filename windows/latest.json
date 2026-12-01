@@ -1,9 +1,9 @@
 {
-  "versionCode": 15,
-  "versionName": "0.4.11",
-  "url": "https://github.com/rcbonaldo-collab/pombomail-releases/releases/download/windows-v0.4.11/PomboMail-Windows.msi",
-  "sha256": "84ce26e713fa77f228d656eb8c3335303d832159636a306381190fdbec93a0f2",
-  "size": 172699275,
-  "notes": "Nova barra de formatação na janela de escrever, no visual do app: desfazer/refazer, fonte, tamanho, negrito, itálico, sublinhado, tachado, cor do texto, marca-texto, alinhamento, listas, recuo, citação, link, imagem e limpar formatação. Aviso de anexo esquecido enquanto você escreve: se o texto fala de anexo e não há nada anexado, aparece uma faixa no rodapé com \"Adicionar anexo…\" (a assinatura e o texto citado não contam).",
+  "versionCode": 16,
+  "versionName": "0.4.12",
+  "url": "https://github.com/rcbonaldo-collab/pombomail-releases/releases/download/windows-v0.4.12/PomboMail-Windows.msi",
+  "sha256": "682fd04c732b3188bf41d070a3d2f7c7717a553c0ae57e724e4ae087ffdfc273",
+  "size": 172699273,
+  "notes": "Correções: a atualização não mostra mais a janela preta do Prompt de Comando (só a barra de progresso do instalador); o menu \"Fonte\" da barra de formatação não dá mais erro ao abrir.",
   "published": "2026-12-01"
 }
