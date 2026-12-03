@@ -1,9 +1,9 @@
 {
-  "versionCode": 22,
-  "versionName": "0.8.0",
-  "url": "https://github.com/rcbonaldo-collab/pombomail-releases/releases/download/windows-v0.8.0/PomboMail-Windows.msi",
-  "sha256": "4f9c30efabb7787c4c1d73ff275002d88c3358ce831965e486305981b7a4e55e",
-  "size": 226250760,
+  "versionCode": 23,
+  "versionName": "0.9.0",
+  "url": "https://github.com/rcbonaldo-collab/pombomail-releases/releases/download/windows-v0.9.0/PomboMail-Windows.msi",
+  "sha256": "0efc1bd417803e14c465ceabedca32d207b95e8bcde9be5d85d5e28e50947b49",
+  "size": 226258952,
   "notes": "Barra de formatação com todas as funções da barra antiga, no visual novo: recortar, copiar e colar, Parágrafo/Título 1–6, todas as fontes instaladas, tamanho em pt (8 a 36), negrito, itálico, sublinhado, tachado, cores, alinhamento, listas, recuo e linha horizontal — além de desfazer/refazer, citação, link, imagem e limpar formatação. Os menus mostram a fonte, o tamanho e o formato de onde está o cursor.",
   "published": "2026-12-03"
 }
