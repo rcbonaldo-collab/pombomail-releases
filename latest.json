@@ -1,10 +1,10 @@
 {
-  "versionCode": 31,
-  "versionName": "0.12.0",
-  "apkUrl": "https://raw.githubusercontent.com/rcbonaldo-collab/pombomail-releases/main/apk/PomboMail-0.12.0.apk",
-  "sha256": "5e624dda50b14215826345c0e0f62bd1481fdf4745ad4b1244f38c6c42b09a45",
-  "size": 31411190,
-  "notes": "Pombo IA: agora também com ChatGPT e Gemini (sua chave) e grátis no celular com a IA do Android (Gemini Nano), para escrever, revisar e resumir.",
-  "published": "2026-12-02",
+  "versionCode": 32,
+  "versionName": "0.12.1",
+  "apkUrl": "https://raw.githubusercontent.com/rcbonaldo-collab/pombomail-releases/main/apk/PomboMail-0.12.1.apk",
+  "sha256": "d88dda161faea0f5d5a26103b1f5b0aa173914a465dc618ad565a1e6e3e7da9b",
+  "size": 31411186,
+  "notes": "Botão Receber de volta na barra de cima, girando enquanto recebe; saiu o círculo de atualizar que ficava parado na lista.",
+  "published": "2026-12-03",
   "signatureSha256": "5ca0a3491be183be779b949d0262e82a37f5d851cb643909a4f6bffed7cb0fe4"
 }
