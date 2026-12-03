@@ -1,10 +1,10 @@
 {
-  "versionCode": 35,
-  "versionName": "0.15.0",
-  "apkUrl": "https://raw.githubusercontent.com/rcbonaldo-collab/pombomail-releases/main/apk/PomboMail-0.15.0.apk",
-  "sha256": "c8c9151d569548e54ffb94ab4de5a08595e0ece8dd2e0b55376965ae2b91620d",
-  "size": 31443954,
-  "notes": "Filtros agora podem procurar palavras no corpo da mensagem (contém / não contém), inclusive no Testar e Executar na caixa inteira. A busca do app também procura no corpo. O Pombo IA cria filtros pelo corpo.",
+  "versionCode": 36,
+  "versionName": "0.16.0",
+  "apkUrl": "https://raw.githubusercontent.com/rcbonaldo-collab/pombomail-releases/main/apk/PomboMail-0.16.0.apk",
+  "sha256": "68c5766eb2204da17f009bcfb95a9323fe7c4519c46d7cf0800ebd5ae8969b7f",
+  "size": 31593050,
+  "notes": "Versão de segurança: e-mails não abrem sites sozinhos, limpeza mais forte do HTML recebido, nomes de anexo disfarçados são revelados, conexão só com TLS 1.2/1.3 e mensagens de erro em português claro. Também ficou mais leve.",
   "published": "2026-12-03",
   "signatureSha256": "5ca0a3491be183be779b949d0262e82a37f5d851cb643909a4f6bffed7cb0fe4"
 }
