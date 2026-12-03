@@ -1,10 +1,10 @@
 {
-  "versionCode": 32,
-  "versionName": "0.12.1",
-  "apkUrl": "https://raw.githubusercontent.com/rcbonaldo-collab/pombomail-releases/main/apk/PomboMail-0.12.1.apk",
-  "sha256": "d88dda161faea0f5d5a26103b1f5b0aa173914a465dc618ad565a1e6e3e7da9b",
-  "size": 31411186,
-  "notes": "Botão Receber de volta na barra de cima, girando enquanto recebe; saiu o círculo de atualizar que ficava parado na lista.",
+  "versionCode": 33,
+  "versionName": "0.13.0",
+  "apkUrl": "https://raw.githubusercontent.com/rcbonaldo-collab/pombomail-releases/main/apk/PomboMail-0.13.0.apk",
+  "sha256": "37abd28ae134fe442dd488fd4273a5f2552c9d3013ab12a2498e838d50bc6ad4",
+  "size": 31427574,
+  "notes": "Filtros: teste na caixa toda (sem mudar nada) e execução em todos os e-mails que combinam.",
   "published": "2026-12-03",
   "signatureSha256": "5ca0a3491be183be779b949d0262e82a37f5d851cb643909a4f6bffed7cb0fe4"
 }
