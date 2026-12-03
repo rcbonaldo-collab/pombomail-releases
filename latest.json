@@ -1,10 +1,10 @@
 {
-  "versionCode": 33,
-  "versionName": "0.13.0",
-  "apkUrl": "https://raw.githubusercontent.com/rcbonaldo-collab/pombomail-releases/main/apk/PomboMail-0.13.0.apk",
-  "sha256": "37abd28ae134fe442dd488fd4273a5f2552c9d3013ab12a2498e838d50bc6ad4",
-  "size": 31427574,
-  "notes": "Filtros: teste na caixa toda (sem mudar nada) e execução em todos os e-mails que combinam.",
+  "versionCode": 34,
+  "versionName": "0.14.0",
+  "apkUrl": "https://raw.githubusercontent.com/rcbonaldo-collab/pombomail-releases/main/apk/PomboMail-0.14.0.apk",
+  "sha256": "ee1a48621d8fee8ca4e585eb99a4bd6dc5676f539cb5448b3b1eff21b54ee588",
+  "size": 31443958,
+  "notes": "Conversas completas em qualquer pasta: as mensagens da mesma conversa que estão em outras pastas aparecem juntas, com a etiqueta da pasta.",
   "published": "2026-12-03",
   "signatureSha256": "5ca0a3491be183be779b949d0262e82a37f5d851cb643909a4f6bffed7cb0fe4"
 }
