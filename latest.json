@@ -1,10 +1,10 @@
 {
-  "versionCode": 34,
-  "versionName": "0.14.0",
-  "apkUrl": "https://raw.githubusercontent.com/rcbonaldo-collab/pombomail-releases/main/apk/PomboMail-0.14.0.apk",
-  "sha256": "ee1a48621d8fee8ca4e585eb99a4bd6dc5676f539cb5448b3b1eff21b54ee588",
-  "size": 31443958,
-  "notes": "Conversas completas em qualquer pasta: as mensagens da mesma conversa que estão em outras pastas aparecem juntas, com a etiqueta da pasta.",
+  "versionCode": 35,
+  "versionName": "0.15.0",
+  "apkUrl": "https://raw.githubusercontent.com/rcbonaldo-collab/pombomail-releases/main/apk/PomboMail-0.15.0.apk",
+  "sha256": "c8c9151d569548e54ffb94ab4de5a08595e0ece8dd2e0b55376965ae2b91620d",
+  "size": 31443954,
+  "notes": "Filtros agora podem procurar palavras no corpo da mensagem (contém / não contém), inclusive no Testar e Executar na caixa inteira. A busca do app também procura no corpo. O Pombo IA cria filtros pelo corpo.",
   "published": "2026-12-03",
   "signatureSha256": "5ca0a3491be183be779b949d0262e82a37f5d851cb643909a4f6bffed7cb0fe4"
 }
