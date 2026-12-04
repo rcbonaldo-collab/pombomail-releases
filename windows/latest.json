@@ -4,6 +4,6 @@
   "url": "https://github.com/rcbonaldo-collab/pombomail-releases/releases/download/windows-v0.10.0/PomboMail-Windows.msi",
   "sha256": "ebaa6398225b44dc1162881ce78b26ac8db6ab373301e267347ad8cda99a4ca0",
   "size": 226684960,
-  "notes": "Barra de formatação com todas as funções da barra antiga, no visual novo: recortar, copiar e colar, Parágrafo/Título 1–6, todas as fontes instaladas, tamanho em pt (8 a 36), negrito, itálico, sublinhado, tachado, cores, alinhamento, listas, recuo e linha horizontal — além de desfazer/refazer, citação, link, imagem e limpar formatação. Os menus mostram a fonte, o tamanho e o formato de onde está o cursor.",
+  "notes": "Versão de segurança: e-mails não abrem sites sozinhos, limpeza mais forte do HTML recebido, anexos com nome disfarçado são revelados, programas e scripts anexados pedem confirmação antes de abrir, conexão só com TLS 1.2/1.3 e mensagens de erro em português claro. Também ficou mais leve.",
   "published": "2026-12-03"
 }
