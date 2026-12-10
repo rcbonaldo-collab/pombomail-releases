@@ -1,9 +1,9 @@
 {
-  "versionCode": 24,
-  "versionName": "0.10.0",
-  "url": "https://github.com/rcbonaldo-collab/pombomail-releases/releases/download/windows-v0.10.0/PomboMail-Windows.msi",
-  "sha256": "ebaa6398225b44dc1162881ce78b26ac8db6ab373301e267347ad8cda99a4ca0",
-  "size": 226684960,
-  "notes": "Versão de segurança: e-mails não abrem sites sozinhos, limpeza mais forte do HTML recebido, anexos com nome disfarçado são revelados, programas e scripts anexados pedem confirmação antes de abrir, conexão só com TLS 1.2/1.3 e mensagens de erro em português claro. Também ficou mais leve.",
-  "published": "2026-12-03"
+    "versionCode":  26,
+    "versionName":  "0.12.0",
+    "url":  "https://github.com/rcbonaldo-collab/pombomail-releases/releases/download/windows-v0.12.0/PomboMail-Windows.msi",
+    "sha256":  "ca5ed7ed7622139b3f236808fb34059faa280c970b1269919a85dacd5643fe41",
+    "size":  226607838,
+    "notes":  "Todas as pastas agora mostram os e-mails sempre do mais recente para o mais antigo (também as pastas preenchidas por filtros). Listas de contatos e a chave do assistente não se perdem mais: o PomboMail abre uma cópia só (abrir de novo traz a janela que já estava aberta, inclusive escondida perto do relógio), a sincronização não espalha mais exclusões causadas por falha de leitura e remover a última conta não apaga mais contatos, listas, tarefas e chaves. Ao enviar, uma janelinha mostra a barra de envio, a contagem e o botão Desfazer.",
+    "published":  "2026-12-10"
 }
