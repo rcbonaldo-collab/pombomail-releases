@@ -1,9 +1,9 @@
 {
-    "versionCode":  27,
-    "versionName":  "0.13.0",
-    "url":  "https://github.com/rcbonaldo-collab/pombomail-releases/releases/download/windows-v0.13.0/PomboMail-Windows.msi",
-    "sha256":  "f281756f93389715778a1506a4ef90f5ed520eb54d2cf665c6cc885bcf619b78",
-    "size":  226607839,
-    "notes":  "O PomboMail agora procura versão nova também com o app aberto (de hora em hora e ao abrir a janela), e não só ao iniciar uma vez por dia: as atualizações aparecem bem mais rápido.",
+    "versionCode":  28,
+    "versionName":  "0.14.0",
+    "url":  "https://github.com/rcbonaldo-collab/pombomail-releases/releases/download/windows-v0.14.0/PomboMail-Windows.msi",
+    "sha256":  "66f936fa56b31d5a097a4ac9ac6b57b491ab6df71aa39e958b4efea8b13ef989",
+    "size":  226628316,
+    "notes":  "Nova tela de configurar a conta, com o céu do site: nuvens passando e o pombo com a carta voando pelo rastro pontilhado (também no tema escuro).",
     "published":  "2026-12-10"
 }
