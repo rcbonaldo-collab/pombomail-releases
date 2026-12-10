@@ -1,9 +1,9 @@
 {
-    "versionCode":  26,
-    "versionName":  "0.12.0",
-    "url":  "https://github.com/rcbonaldo-collab/pombomail-releases/releases/download/windows-v0.12.0/PomboMail-Windows.msi",
-    "sha256":  "ca5ed7ed7622139b3f236808fb34059faa280c970b1269919a85dacd5643fe41",
-    "size":  226607838,
-    "notes":  "Todas as pastas agora mostram os e-mails sempre do mais recente para o mais antigo (também as pastas preenchidas por filtros). Listas de contatos e a chave do assistente não se perdem mais: o PomboMail abre uma cópia só (abrir de novo traz a janela que já estava aberta, inclusive escondida perto do relógio), a sincronização não espalha mais exclusões causadas por falha de leitura e remover a última conta não apaga mais contatos, listas, tarefas e chaves. Ao enviar, uma janelinha mostra a barra de envio, a contagem e o botão Desfazer.",
+    "versionCode":  27,
+    "versionName":  "0.13.0",
+    "url":  "https://github.com/rcbonaldo-collab/pombomail-releases/releases/download/windows-v0.13.0/PomboMail-Windows.msi",
+    "sha256":  "f281756f93389715778a1506a4ef90f5ed520eb54d2cf665c6cc885bcf619b78",
+    "size":  226607839,
+    "notes":  "O PomboMail agora procura versão nova também com o app aberto (de hora em hora e ao abrir a janela), e não só ao iniciar uma vez por dia: as atualizações aparecem bem mais rápido.",
     "published":  "2026-12-10"
 }
