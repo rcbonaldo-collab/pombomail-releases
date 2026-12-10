@@ -1,10 +1,10 @@
 {
-  "versionCode": 38,
-  "versionName": "0.18.0",
-  "apkUrl": "https://raw.githubusercontent.com/rcbonaldo-collab/pombomail-releases/main/apk/PomboMail-0.18.0.apk",
-  "sha256": "847485f8ff2a9b737d4aa5ef6c62fe4e30e01a845bdadd6ca49077be6ddc99dc",
+  "versionCode": 39,
+  "versionName": "0.19.0",
+  "apkUrl": "https://raw.githubusercontent.com/rcbonaldo-collab/pombomail-releases/main/apk/PomboMail-0.19.0.apk",
+  "sha256": "1be05532fda863982e309d4bdb6aacacccc1034fb6a96a75ea010828930f602a",
   "size": 31609438,
-  "notes": "Todas as pastas agora mostram os e-mails sempre do mais recente para o mais antigo, inclusive as pastas preenchidas por filtros.",
-  "published": "2026-12-07",
+  "notes": "O PomboMail agora procura versão nova também com o app aberto (de hora em hora e ao abrir a janela), e não só ao iniciar uma vez por dia: as atualizações aparecem bem mais rápido.",
+  "published": "2026-12-10",
   "signatureSha256": "5ca0a3491be183be779b949d0262e82a37f5d851cb643909a4f6bffed7cb0fe4"
 }
