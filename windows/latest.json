@@ -1,9 +1,9 @@
 {
-    "versionCode":  28,
-    "versionName":  "0.14.0",
-    "url":  "https://github.com/rcbonaldo-collab/pombomail-releases/releases/download/windows-v0.14.0/PomboMail-Windows.msi",
-    "sha256":  "66f936fa56b31d5a097a4ac9ac6b57b491ab6df71aa39e958b4efea8b13ef989",
-    "size":  226628316,
-    "notes":  "Nova tela de configurar a conta, com o céu do site: nuvens passando e o pombo com a carta voando pelo rastro pontilhado (também no tema escuro).",
-    "published":  "2026-12-10"
+    "versionCode":  29,
+    "versionName":  "0.15.0",
+    "url":  "https://github.com/rcbonaldo-collab/pombomail-releases/releases/download/windows-v0.15.0/PomboMail-Windows.msi",
+    "sha256":  "0bc060991b0522737f552c2ad9d533fe4f36707974cc8ec3f67aca80bd7ded81",
+    "size":  227025533,
+    "notes":  "O PomboMail agora se chama BirdMail: nome, ícone e atalho novos, com as mesmas contas, e-mails e configurações. Depois de instalar, abra o BirdMail pelo menu Iniciar (o atalho antigo some e o navegador pode baixar o instalador de novo: pode ignorar). Inclui ainda: nova tela de configurar a conta com o céu do site, atualizações aparecem com o app aberto e correções de segurança (não troca de conta enquanto você escreve; respostas automáticas não se repetem).",
+    "published":  "2026-12-11"
 }
