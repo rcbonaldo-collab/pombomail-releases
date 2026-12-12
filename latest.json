@@ -1,10 +1,10 @@
 {
-  "versionCode": 44,
-  "versionName": "0.24.0",
-  "apkUrl": "https://raw.githubusercontent.com/rcbonaldo-collab/pombomail-releases/main/apk/PomboMail-0.24.0.apk",
-  "sha256": "3c4f789b73903a14ad27ad89ff3dc97addb3a71a655166afda15bf34d9690026",
+  "versionCode": 45,
+  "versionName": "0.25.0",
+  "apkUrl": "https://raw.githubusercontent.com/rcbonaldo-collab/pombomail-releases/main/apk/PomboMail-0.25.0.apk",
+  "sha256": "e0e1b2904d424b75b69078b87da3d736223242135a77bb8d3e5903346f491b0c",
   "size": 33605006,
-  "notes": "Widgets na tela inicial: Caixa de Entrada (não lidas e os e-mails mais recentes, de uma conta ou de todas, ou só a contagem), Escrever, Agenda (próximos 14 dias) e Tarefas (as de hoje, para marcar como feitas). Segure o ícone do BirdMail para os atalhos Escrever, Agenda e Tarefas.",
+  "notes": "No tablet, o app não fica mais por baixo das barras do sistema (hora e bateria em cima, navegação embaixo). Abertura mais estável: as conexões com o servidor fecham direito, a página do e-mail se recupera sozinha se falhar e, se o app fechar com erro, na abertura seguinte ele se recupera e guarda um relatório em Configurações › Sobre o BirdMail.",
   "published": "2026-12-12",
   "signatureSha256": "5ca0a3491be183be779b949d0262e82a37f5d851cb643909a4f6bffed7cb0fe4"
 }
