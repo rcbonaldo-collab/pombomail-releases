@@ -1,9 +1,9 @@
 {
-    "versionCode":  32,
-    "versionName":  "0.18.0",
-    "url":  "https://github.com/rcbonaldo-collab/pombomail-releases/releases/download/windows-v0.18.0/PomboMail-Windows.msi",
-    "sha256":  "6a15068ed4895cd306b3e4a6232f78f6ebd0cfe0924f2c4fe5d7d07b99f2e0d3",
-    "size":  227189375,
-    "notes":  "Novo aviso de e-mail: quando chega uma mensagem, aparece um cartão do BirdMail no canto de baixo da tela, no estilo dos avisos do Windows 11, com a conta, quem mandou e o assunto. Clique para abrir a mensagem; ele some sozinho em alguns segundos e fica parado com o mouse em cima. Pelo botão \"···\" dá para desligar os avisos. Antes o aviso só aparecia com a opção de fechar o app para perto do relógio ligada.",
+    "versionCode":  33,
+    "versionName":  "0.19.0",
+    "url":  "https://github.com/rcbonaldo-collab/pombomail-releases/releases/download/windows-v0.19.0/PomboMail-Windows.msi",
+    "sha256":  "16971fb73b82a522cf0583aaea1b005fff6b7ebbff64fd8feae75b5ca45fa159",
+    "size":  227189374,
+    "notes":  "Atualização mais limpa: ao instalar uma versão nova, a janela preta do Prompt de Comando não aparece mais, só a barra de progresso do instalador do Windows. Se o jeito sem janela não funcionar no seu computador, o BirdMail usa outro, para a atualização sempre acontecer.",
     "published":  "2026-12-13"
 }
