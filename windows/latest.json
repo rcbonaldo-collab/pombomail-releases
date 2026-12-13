@@ -1,9 +1,9 @@
 {
-    "versionCode":  29,
-    "versionName":  "0.15.0",
-    "url":  "https://github.com/rcbonaldo-collab/pombomail-releases/releases/download/windows-v0.15.0/PomboMail-Windows.msi",
-    "sha256":  "0bc060991b0522737f552c2ad9d533fe4f36707974cc8ec3f67aca80bd7ded81",
-    "size":  227025533,
-    "notes":  "O PomboMail agora se chama BirdMail: nome, ícone e atalho novos, com as mesmas contas, e-mails e configurações. Depois de instalar, abra o BirdMail pelo menu Iniciar (o atalho antigo some e o navegador pode baixar o instalador de novo: pode ignorar). Inclui ainda: nova tela de configurar a conta com o céu do site, atualizações aparecem com o app aberto e correções de segurança (não troca de conta enquanto você escreve; respostas automáticas não se repetem).",
-    "published":  "2026-12-11"
+    "versionCode":  31,
+    "versionName":  "0.17.0",
+    "url":  "https://github.com/rcbonaldo-collab/pombomail-releases/releases/download/windows-v0.17.0/PomboMail-Windows.msi",
+    "sha256":  "19c9925511e07166f8a70e0b14197525ab51f497c4c3a2f8401512783fd0cffd",
+    "size":  227160702,
+    "notes":  "Conta Bird: uma conta só sua para sincronizar o BirdMail entre computador e celular (e, depois, os outros apps Bird), com criptografia de ponta a ponta: nem o BirdMail consegue ler os seus dados. Ela aparece na primeira tela para quem começa agora e fica em Configurações › Sincronização entre aparelhos › Conta Bird. Entrando num computador novo, as suas contas de e-mail, contatos e configurações voltam sozinhas. Encaminhar e responder agora mandam a mensagem original inteira, como foi recebida, com imagens, tabelas e formatação; na janela de escrever, a original aparece abaixo do seu texto e pode ser ocultada. Também: as conexões com o servidor de e-mail agora fecham direito ao trocar de conta ou sair.",
+    "published":  "2026-12-13"
 }
