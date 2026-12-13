@@ -1,9 +1,9 @@
 {
-    "versionCode":  31,
-    "versionName":  "0.17.0",
-    "url":  "https://github.com/rcbonaldo-collab/pombomail-releases/releases/download/windows-v0.17.0/PomboMail-Windows.msi",
-    "sha256":  "19c9925511e07166f8a70e0b14197525ab51f497c4c3a2f8401512783fd0cffd",
-    "size":  227160702,
-    "notes":  "Conta Bird: uma conta só sua para sincronizar o BirdMail entre computador e celular (e, depois, os outros apps Bird), com criptografia de ponta a ponta: nem o BirdMail consegue ler os seus dados. Ela aparece na primeira tela para quem começa agora e fica em Configurações › Sincronização entre aparelhos › Conta Bird. Entrando num computador novo, as suas contas de e-mail, contatos e configurações voltam sozinhas. Encaminhar e responder agora mandam a mensagem original inteira, como foi recebida, com imagens, tabelas e formatação; na janela de escrever, a original aparece abaixo do seu texto e pode ser ocultada. Também: as conexões com o servidor de e-mail agora fecham direito ao trocar de conta ou sair.",
+    "versionCode":  32,
+    "versionName":  "0.18.0",
+    "url":  "https://github.com/rcbonaldo-collab/pombomail-releases/releases/download/windows-v0.18.0/PomboMail-Windows.msi",
+    "sha256":  "6a15068ed4895cd306b3e4a6232f78f6ebd0cfe0924f2c4fe5d7d07b99f2e0d3",
+    "size":  227189375,
+    "notes":  "Novo aviso de e-mail: quando chega uma mensagem, aparece um cartão do BirdMail no canto de baixo da tela, no estilo dos avisos do Windows 11, com a conta, quem mandou e o assunto. Clique para abrir a mensagem; ele some sozinho em alguns segundos e fica parado com o mouse em cima. Pelo botão \"···\" dá para desligar os avisos. Antes o aviso só aparecia com a opção de fechar o app para perto do relógio ligada.",
     "published":  "2026-12-13"
 }
