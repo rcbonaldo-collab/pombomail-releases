@@ -1,9 +1,9 @@
 {
-    "versionCode":  34,
-    "versionName":  "0.20.0",
-    "url":  "https://github.com/rcbonaldo-collab/pombomail-releases/releases/download/windows-v0.20.0/PomboMail-Windows.msi",
-    "sha256":  "66676de0e33ee9e35873162ca049cf1bd7a4777a2df6b39af8da8d6b6fff9dba",
-    "size":  227218047,
-    "notes":  "A agenda do BirdMail agora sincroniza pela conta Bird: os compromissos criados no app e os convites aceitos aparecem no computador, no celular e no BirdCalendar, e o que você muda num deles muda nos outros. Também: a atualização do BirdMail passa a instalar sem a janela preta do Prompt de Comando.",
-    "published":  "2026-12-13"
+    "versionCode":  35,
+    "versionName":  "0.21.0",
+    "url":  "https://github.com/rcbonaldo-collab/pombomail-releases/releases/download/windows-v0.21.0/PomboMail-Windows.msi",
+    "sha256":  "8c0e4b022d60ea74d581fc3ae80980e605f794da2872b500e75ed00476bdce3a",
+    "size":  174111846,
+    "notes":  "Os eventos que se repetem, criados no BirdCalendar, agora aparecem em todas as datas na agenda do BirdMail. A conta Bird passa a ser criada em conta.birdwork.dev, que também mostra o seu plano; quando o plano grátis chega ao limite, o app avisa e continua com os seus dados. O instalador ficou menor, a sincronização não para mais por causa de um item com defeito e mensagens cifradas sem proteção contra alteração deixaram de ser abertas.",
+    "published":  "2026-12-18"
 }
